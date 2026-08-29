@@ -1,0 +1,71 @@
+/* Body Class */
+body {
+    background: white;
+}
+
+/*  Animation Dropdown Canvas */
+#canvas1 {
+    image-rendering: pixelated;
+    border: 5px solid black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 640px;
+    height: 480px;
+}
+
+.controls {
+    position: absolute;
+    z-index: 10;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.controls, select, option {
+    font-size: 25px;
+}
+
+/*============================*/
+
+
+
+/* Parallax Background Canvas */
+#canvas2 {
+    position: relative;
+    border: 3px solid white;
+    width: 640px;
+    height: 480px;
+}
+
+#container {
+    position: absolute;
+    width: 640px;
+    height: 480px;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    font-size: 25px;
+
+}
+
+#slider {
+    width: 100%;
+}
+
+p {
+    color: white;
+}
+
+
+/* Enemies */
+#canvas3 {
+    border: 3px solid black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 1000px;
+    width: 500px;
+}
